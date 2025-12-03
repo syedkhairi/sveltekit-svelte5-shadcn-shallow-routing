@@ -1,18 +1,6 @@
-# sv
+# Shallow Routing Example using SvelteKit 2 + Svelte 5 + Shadcn-Svelte
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
-
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project in the current directory
-npx sv create
-
-# create a new project in my-app
-npx sv create my-app
-```
+This is based on example by [Huntabyte](https://github.com/huntabyte/sk2-shallow-routing/tree/main) but using the new runes and to test out whether shallow routing still works.
 
 ## Developing
 
